@@ -1,0 +1,28 @@
+[Desktop Entry]
+Actions=Play;Return;Switch;
+Categories=Game;
+Comment=Launch fullscreen Steam on this desktop
+Exec=/usr/bin/gamescope-desktop
+Icon=games-app-symbolic
+Name=Gamescope Desktop
+NoDisplay=false
+Path=
+PrefersNonDefaultGPU=false
+StartupNotify=false
+Terminal=false
+TerminalOptions=
+Type=Application
+X-KDE-SubstituteUID=false
+X-KDE-Username=
+
+[Desktop Action Play]
+Exec="/usr/bin/gamescope-desktop" --quick
+Name=Launch fullscreen
+
+[Desktop Action Return]
+Exec="/usr/bin/gamescope-desktop-exit"
+Name=Return to Desktop
+
+[Desktop Action Switch]
+Exec="/usr/bin/gamescope-desktop-switch"
+Name=Switch Desktop

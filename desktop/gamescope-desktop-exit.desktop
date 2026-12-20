@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Return to Desktop (Gamescope)
+Comment=Ask the nested Steam client to exit
+Exec="/usr/bin/gamescope-desktop-exit"
+Icon=go-previous
+Terminal=false
+Categories=Game;
+StartupNotify=false

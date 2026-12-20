@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Switch Desktop
+Comment=Lock and switch to a running desktop or the login screen
+Exec="/usr/bin/gamescope-desktop-switch"
+Icon=system-switch-user
+Terminal=false
+Categories=System;
+StartupNotify=false

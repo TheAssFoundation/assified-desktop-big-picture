@@ -1,0 +1,4 @@
+#!/bin/sh
+# Gamescope Desktop
+# exec /usr/bin/python3 -B -E -s "/usr/lib/assified-desktop-big-picture/launcher.py" --exit "$@"
+pkill steam
