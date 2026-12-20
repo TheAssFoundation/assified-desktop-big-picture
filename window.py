@@ -202,13 +202,11 @@ class Window(QWidget):
         self.play.setObjectName('primary')
         self.play.clicked.connect(self.start)
         box.addWidget(self.play)
-        self.switcher = QPushButton('Switch desktop…')
-        self.switcher.clicked.connect(self.desktops)
         self.inspect = QPushButton('Diagnostics')
         self.inspect.clicked.connect(self.check)
         logs = QPushButton('Open logs')
         logs.clicked.connect(self.logs)
-        box.addLayout(row(self.switcher, self.inspect, logs))
+        box.addLayout(row(self.inspect, logs))
         box.addWidget(label('HDR and VRR are requests. Verify both in-game and on the display.', 'hint'))
 
     def tell(self, message, error=False):
@@ -228,7 +226,7 @@ class Window(QWidget):
 
     def lock(self, busy):
         self.busy = busy
-        for item in self.inputs + [self.switcher]:
+        for item in self.inputs:
             item.setEnabled(not busy)
         self.play.setEnabled(True)
         self.play.setText('Return to desktop' if busy else 'Launch fullscreen')
