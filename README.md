@@ -32,3 +32,7 @@ The maintainer observed the metrics, working FPS counter and clean return via **
 - **Switch Desktop** is a separate, optional session switcher. It can take you to the login screen. You do not need it to leave Big Picture.
 
 MIT licensed. Built on [Gamescope](https://github.com/ValveSoftware/gamescope), [Steam](https://store.steampowered.com/), [MangoHud](https://github.com/flightlessmango/MangoHud) and PyQt. Independent community launcher. Steam and Gamescope are installed separately by the package manager.
+
+## GitHub metrics
+
+[![TheAssFoundation GitHub metrics](https://raw.githubusercontent.com/TheAssFoundation/ass-reconnect/refs/heads/metrics/metrics.svg)](https://github.com/TheAssFoundation)
