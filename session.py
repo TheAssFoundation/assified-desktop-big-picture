@@ -206,8 +206,10 @@ def nested_env(settings):
     env = os.environ.copy()
     env['GAMESCOPE_DESKTOP_STATE'] = str(STATE.parent)
     env['PATH'] = str(HERE/'hooks') + os.pathsep + env.get('PATH', os.defpath)
-    if settings.hdr:
-        env.update(ENABLE_HDR_WSI='1', DXVK_HDR='1')
+    # The saved profile owns HDR policy, not the host environment.
+    # Explicit zeroes also override inherited game/Steam HDR defaults.
+    hdr = '1' if settings.hdr else '0'
+    env.update(ENABLE_HDR_WSI=hdr, DXVK_HDR=hdr, PROTON_ENABLE_HDR=hdr)
     return env
 
 
